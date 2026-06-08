@@ -1,5 +1,4 @@
 # Ngày 8 — RAG Pipeline v2
-
 **Chương 2 | Ngày 8 trong 15**
 
 ---
@@ -658,5 +657,6 @@ pytest tests/test_individual.py::TestTask5 -v
 - [Jina Reranker](https://jina.ai/reranker/) — Cross-encoder reranking API
 - Liu et al. (2023), *Lost in the Middle: How Language Models Use Long Contexts*
 # Day08_RAG_pipeline_cohort2
-#   2 A 2 0 2 6 0 0 9 6 5 - L e H o a n g N a m - V i n u n i _ D a y 0 8  
+#   2 A 2 0 2 6 0 0 9 6 5 - L e H o a n g N a m - V i n u n i _ D a y 0 8 
+ 
  
