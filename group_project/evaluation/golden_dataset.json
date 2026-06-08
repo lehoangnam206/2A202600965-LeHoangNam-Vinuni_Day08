@@ -1,0 +1,87 @@
+[
+  {
+    "question": "Bình Gold được cơ quan chức năng xác định là ai trong vụ lái xe dương tính ma túy?",
+    "expected_answer": "Bình Gold được xác định là Vũ Xuân B., sinh năm 1997, trú tại Thanh Hà, Hải Dương.",
+    "expected_context": "Sáng 24-7, đại diện Cục CSGT cho biết tài xế dương tính với ma túy điều khiển xe Audi chèn ép ô tô khác trên cao tốc được xác định là Vũ Xuân B. (SN 1997, trú tại Thanh Hà, Hải Dương), nam rapper có tên Bình Gold."
+  },
+  {
+    "question": "Bình Gold bị kiểm tra dương tính với chất gì?",
+    "expected_answer": "Bình Gold dương tính với chất ma túy, bài báo nêu cụ thể là cần sa và bồ đà.",
+    "expected_context": "Qua kiểm tra ban đầu, Vũ Xuân B. dương tính với chất ma túy (cần sa, bồ đà)."
+  },
+  {
+    "question": "Bình Gold đã có hành vi gì trên cao tốc Nội Bài - Lào Cai?",
+    "expected_answer": "Anh điều khiển xe lạng lách, chèn ép các xe khác đi cùng chiều và có dấu hiệu gây rối trật tự công cộng.",
+    "expected_context": "Vũ Xuân B. điều khiển xe ô tô chạy lạng lách, chèn ép các xe khác đi cùng chiều, có dấu hiệu gây rối trật tự công cộng trên tuyến cao tốc Nội Bài - Lào Cai."
+  },
+  {
+    "question": "Lực lượng chức năng dừng xe của Bình Gold vào khoảng thời gian nào?",
+    "expected_answer": "Lực lượng chức năng dừng xe gần 22 giờ tối ngày 23-7.",
+    "expected_context": "Đến gần 22 giờ tối cùng ngày, lực lượng chức năng đã dừng xe, tiến hành kiểm soát đối với Vũ Xuân B."
+  },
+  {
+    "question": "Nhà thiết kế Công Trí bị bài báo nêu là liên quan đến vấn đề gì?",
+    "expected_answer": "Công Trí bị nêu là bị bắt vì liên quan đến đường dây tổ chức, mua bán và sử dụng trái phép chất ma túy.",
+    "expected_context": "Nhà thiết kế Công Trí bị bắt vì liên quan đến đường dây tổ chức, mua bán và sử dụng trái phép chất ma túy."
+  },
+  {
+    "question": "Trước khi vướng vòng lao lý, Công Trí có vị trí thế nào trong làng thời trang?",
+    "expected_answer": "Công Trí được mô tả là nhà thiết kế hàng đầu, người tiên phong đưa thời trang Việt tiếp cận thị trường quốc tế.",
+    "expected_context": "Nguyễn Công Trí sinh năm 1978, quê Đà Nẵng, là ủy viên của Hiệp hội Thời trang châu Á. Anh thành lập thương hiệu riêng từ năm 2009, được biết đến như người tiên phong đưa thời trang Việt tiếp cận thị trường quốc tế."
+  },
+  {
+    "question": "Những ngôi sao quốc tế nào từng chọn thiết kế của Công Trí?",
+    "expected_answer": "Bài báo nêu Beyoncé, Miley Cyrus, Jennifer Lopez, Charlize Theron, Michelle Obama, Zendaya, Rosé và Rebecca Ferguson từng chọn thiết kế của Công Trí.",
+    "expected_context": "Các bộ sưu tập của Công Trí từng được nhiều ngôi sao nổi tiếng thế giới lựa chọn như Beyoncé, Miley Cyrus, Jennifer Lopez, Charlize Theron, Michelle Obama, Zendaya, Rosé (Blackpink), Rebecca Ferguson."
+  },
+  {
+    "question": "Ca sĩ Chi Dân và người mẫu An Tây có tên thật là gì?",
+    "expected_answer": "Ca sĩ Chi Dân tên thật là Nguyễn Trung Hiếu; người mẫu An Tây tên thật là Nguyễn Thị An.",
+    "expected_context": "Công an TP HCM đã ra lệnh bắt Nguyễn Trung Hiếu - ca sĩ Chi Dân; Nguyễn Thị An - người mẫu An Tây."
+  },
+  {
+    "question": "Công an TP HCM ra lệnh bắt tạm giam Chi Dân và An Tây để điều tra hành vi gì?",
+    "expected_answer": "Họ bị bắt tạm giam để điều tra hành vi liên quan đến ma túy.",
+    "expected_context": "Ngày 14-11, Công an TP HCM cho biết đã ra lệnh bắt tạm giam Nguyễn Trung Hiếu, Nguyễn Thị An để điều tra hành vi liên quan đến ma túy."
+  },
+  {
+    "question": "Công an TP HCM mô tả phương châm xử lý đường dây ma túy như thế nào?",
+    "expected_answer": "Công an TP HCM nêu phương châm không đánh khúc giữa, bắt cả đường dây, đối tượng chủ mưu, cầm đầu và xử lý đến đối tượng sử dụng trái phép chất ma túy.",
+    "expected_context": "Công an TP HCM đã thực hiện đúng phương châm \"không đánh khúc giữa, bắt cả đường dây, đối tượng chủ mưu, cầm đầu, xử lý đến đối tượng sử dụng trái phép chất ma túy\"."
+  },
+  {
+    "question": "Tin đồn trên mạng xã hội về Diệp Lâm Anh, Công Trí và Hồ Quang Hiếu là gì?",
+    "expected_answer": "Mạng xã hội lan truyền tin đồn rằng Diệp Lâm Anh, Công Trí và Hồ Quang Hiếu bị bắt vì sử dụng chất cấm và phải đóng phạt để được tại ngoại.",
+    "expected_context": "Mạng xã hội lan truyền thông tin 3 người nổi tiếng gồm nhà thiết kế Công Trí, ca sĩ Hồ Quang Hiếu và ca sĩ - diễn viên Diệp Lâm Anh bị bắt vì sử dụng chất cấm; mỗi người đã phải đóng phạt 12 tỉ đồng để được tại ngoại."
+  },
+  {
+    "question": "Diệp Lâm Anh phản hồi tin đồn bị bắt vì liên quan ma túy như thế nào?",
+    "expected_answer": "Diệp Lâm Anh phản hồi gay gắt, hỏi bắt thời gian nào, công an khu vực nào bắt và mời người tung tin lên công an xác nhận.",
+    "expected_context": "Diệp Lâm Anh nói: \"Bắt thời gian nào? Công an khu vực nào bắt? Mời các đồng chí lên thẳng Công an cùng em xác nhận rồi đi đồn thì nó uy tín hơn.\""
+  },
+  {
+    "question": "Bài viết về Diệp Lâm Anh nhấn mạnh điều gì về tin đồn nghệ sĩ dùng chất cấm?",
+    "expected_answer": "Bài viết nhấn mạnh việc gán nghệ sĩ với tin đồn sử dụng chất cấm khi không có cơ sở là thiếu đạo đức và ảnh hưởng nghiêm trọng đến hình ảnh nghệ sĩ.",
+    "expected_context": "Nếu việc gán nghệ sĩ với các tin đồn nhạy cảm như sử dụng chất cấm không có cơ sở là hành vi thiếu đạo đức, ảnh hưởng nghiêm trọng đến hình ảnh nghệ sĩ trước công chúng."
+  },
+  {
+    "question": "Lệ Hằng bị khởi tố năm 2023 về tội gì?",
+    "expected_answer": "Năm 2023, Lệ Hằng bị khởi tố về tội mua bán trái phép chất ma túy.",
+    "expected_context": "Năm 2023, nữ diễn viên Lệ Hằng tên thật là Bùi Thị Lệ Hằng bị Cơ quan Cảnh sát điều tra Công an quận Đống Đa - Hà Nội ra quyết định khởi tố về tội \"Mua bán trái phép chất ma túy\"."
+  },
+  {
+    "question": "Hữu Tín khai gì về việc sử dụng và tàng trữ ma túy?",
+    "expected_answer": "Hữu Tín khai tháng 4-2022 cùng bạn bè tụ tập tại một quán bar ở quận 1 để sử dụng ma túy, rồi đem số ma túy còn dư về căn hộ để có dịp thì sử dụng.",
+    "expected_context": "Tháng 6-2022, diễn viên hài Hữu Tín bị lực lượng chức năng bắt. Anh khai tháng 4-2022 cùng bạn bè tụ tập tại một quán bar ở quận 1 để sử dụng ma túy. Đến cuối buổi tiệc, Tín đem số ma túy còn dư về căn hộ để có dịp thì sử dụng."
+  },
+  {
+    "question": "Châu Việt Cường nhận mức án nào và bài báo nêu nguyên nhân hành vi là gì?",
+    "expected_answer": "Châu Việt Cường nhận mức án 11 năm tù giam về tội giết người; bài báo nêu nam ca sĩ thực hiện hành vi vì bị ảo giác do sử dụng ma túy.",
+    "expected_context": "Châu Việt Cường nhận mức án 11 năm tù giam về tội \"Giết người\". Nam ca sĩ thực hiện hành vi vì bị ảo giác do sử dụng ma túy."
+  },
+  {
+    "question": "Hiệp Gà bị bắt và nhận án tù như thế nào?",
+    "expected_answer": "Hiệp Gà bị bắt quả tang tàng trữ trái phép chất ma túy vào tháng 4-2007 và tháng 7-2007 bị tuyên án 2 năm tù giam.",
+    "expected_context": "Tháng 4-2007, Hiệp \"Gà\" bị Công an phường Phương Liên, quận Đống Đa, Hà Nội bắt quả tang tàng trữ trái phép chất ma túy. Đến tháng 7-2007, anh bị tuyên án 2 năm tù giam."
+  }
+]
